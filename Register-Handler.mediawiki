@@ -1,0 +1,8 @@
+You need to register the handler so the event bus can get the handler by type.
+
+   public void ConfigureServices(IServiceCollection services)
+   {
+       services.AddRabbitMq(Configuration);
+       services.AddTransient<EventFromMicroserviceAHandler>();
+       ...
+   }
