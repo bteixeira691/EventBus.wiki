@@ -1,5 +1,12 @@
 To register the ApolloBus, you need to addRabbitMq(...). 
-![https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceA/Startup.cs](Line 30). 
+https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceA/Startup.cs[StartupFile]
+
+  public void ConfigureServices(IServiceCollection services)
+  {
+     services.AddRabbitMq(Configuration);
+      ...
+  }
+
 
 To add the configuration, you need to write in your appsetting the following code.
 
