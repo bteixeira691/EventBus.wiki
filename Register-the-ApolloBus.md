@@ -1,5 +1,5 @@
-To register the ApolloBus, you need to addRabbitMq(...). 
-https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceA/Startup.cs[StartupFile]
+To register the ApolloBus, you need to addRabbitMq(...)  [StartupFile](https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceA/Startup.cs)
+
 
   public void ConfigureServices(IServiceCollection services)
   {
