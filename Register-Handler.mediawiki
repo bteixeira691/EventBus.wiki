@@ -6,3 +6,6 @@ You need to register the handler so the event bus can get the handler by type.
        services.AddTransient<EventFromMicroserviceAHandler>();
        ...
    }
+
+[https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceB/Startup.cs Startup]
+
