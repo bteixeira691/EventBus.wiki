@@ -9,4 +9,4 @@
 [rabbitMQ]: https://github.com/bteixeira691/EventBus/wiki/RabbitMQ
 [registerTheApolloBus]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus
 [handler]: https://github.com/bteixeira691/EventBus/wiki/Handler
-[sHandler]https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler
+[sHandler]: https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler
