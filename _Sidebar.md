@@ -3,6 +3,7 @@
 * [Event][event]
 # [RabbitMQ][rabbitMQ]
 * [Register the ApolloBus][registerTheApolloBus]
+* [Publish Message][publish]
 * [Handler][handler]
 * [Subscribe Handler][sHandler]
 
@@ -12,3 +13,4 @@
 [handler]: https://github.com/bteixeira691/EventBus/wiki/Handler
 [sHandler]: https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler
 [event]: https://github.com/bteixeira691/EventBus/wiki/The-Message
+[publish]: https://github.com/bteixeira691/EventBus/wiki/Publish-Message
