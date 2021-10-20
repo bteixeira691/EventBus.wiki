@@ -1,1 +1,3 @@
-Welcome to the EventBus wiki!
+A simple event bus using RabbitMq or Kafka. 
+
+
