@@ -1,6 +1,6 @@
-# My menu
+# Menu
 * [Home][home]
-* [RabbitMQ][rabbitMQ]
+# [RabbitMQ][rabbitMQ]
 * [Register the ApolloBus][registerTheApolloBus]
 
 [home]: https://github.com/bteixeira691/EventBus/wiki
