@@ -8,7 +8,7 @@
 * [Subscribe Handler][sHandler]
 
 # [Kafka][kafka]
-
+* [Register The ApolloBus][registerTheApolloBusKafka]
 
 [home]: https://github.com/bteixeira691/EventBus/wiki
 [rabbitMQ]: https://github.com/bteixeira691/EventBus/wiki/RabbitMQ
@@ -20,3 +20,4 @@
 
 
 [kafka]: https://github.com/bteixeira691/EventBus/wiki/Kafka
+[registerTheApolloBusKafka]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus-Kafka
