@@ -1,6 +1,7 @@
 # Menu
 * [Home][home]
 * [Event][event]
+
 # [RabbitMQ][rabbitMQ]
 * [Register the ApolloBus][registerTheApolloBus]
 * [Publish Message][publish]
@@ -11,13 +12,15 @@
 * [Register The ApolloBus][registerTheApolloBusKafka]
 * [Publish Message][publishMessageKafka]
 * [Handler][handlerKafka]
+* [Subscribe Handler][sHandlerKafka]
 
 [home]: https://github.com/bteixeira691/EventBus/wiki
+[event]: https://github.com/bteixeira691/EventBus/wiki/The-Message
+
 [rabbitMQ]: https://github.com/bteixeira691/EventBus/wiki/RabbitMQ
 [registerTheApolloBus]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus
 [handler]: https://github.com/bteixeira691/EventBus/wiki/Handler
 [sHandler]: https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler
-[event]: https://github.com/bteixeira691/EventBus/wiki/The-Message
 [publish]: https://github.com/bteixeira691/EventBus/wiki/Publish-Message
 
 
@@ -25,3 +28,4 @@
 [registerTheApolloBusKafka]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus-Kafka
 [publishMessageKafka]: https://github.com/bteixeira691/EventBus/wiki/Publish-Message-Kafka
 [handlerKafka]: https://github.com/bteixeira691/EventBus/wiki/Handler-Kafka
+[sHandlerKafka]: https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler-Kafka
