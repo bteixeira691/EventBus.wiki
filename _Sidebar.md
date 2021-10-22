@@ -7,6 +7,9 @@
 * [Handler][handler]
 * [Subscribe Handler][sHandler]
 
+# [Kafka][kafka]
+
+
 [home]: https://github.com/bteixeira691/EventBus/wiki
 [rabbitMQ]: https://github.com/bteixeira691/EventBus/wiki/RabbitMQ
 [registerTheApolloBus]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus
@@ -14,3 +17,6 @@
 [sHandler]: https://github.com/bteixeira691/EventBus/wiki/Subscribe-the-Handler
 [event]: https://github.com/bteixeira691/EventBus/wiki/The-Message
 [publish]: https://github.com/bteixeira691/EventBus/wiki/Publish-Message
+
+
+[kafka]: https://github.com/bteixeira691/EventBus/wiki/Kafka
