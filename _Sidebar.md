@@ -10,6 +10,7 @@
 # [Kafka][kafka]
 * [Register The ApolloBus][registerTheApolloBusKafka]
 * [Publish Message][publishMessageKafka]
+* [Handler][handlerKafka]
 
 [home]: https://github.com/bteixeira691/EventBus/wiki
 [rabbitMQ]: https://github.com/bteixeira691/EventBus/wiki/RabbitMQ
@@ -23,3 +24,4 @@
 [kafka]: https://github.com/bteixeira691/EventBus/wiki/Kafka
 [registerTheApolloBusKafka]: https://github.com/bteixeira691/EventBus/wiki/Register-the-ApolloBus-Kafka
 [publishMessageKafka]: https://github.com/bteixeira691/EventBus/wiki/Publish-Message-Kafka
+[handlerKafka]: https://github.com/bteixeira691/EventBus/wiki/Handler-Kafka
