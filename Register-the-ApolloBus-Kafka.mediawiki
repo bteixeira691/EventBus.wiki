@@ -8,14 +8,13 @@ To register the ApolloBus, you need to AddKafka(...)  [https://github.com/bteixe
   }
 
 
-To add the configuration, you need to write in your appsetting the following code.
+To add the configuration, you need to write in your appsettings the following code.
 
 
   "Kafka": {
     "ProducerConfig": {
       "BootstrapServers": "localhost:9092",
       "MessageTimeoutMs": "10000"
-
     },
     "ConsumerConfig": {
       "BootstrapServers": "localhost:9092"
