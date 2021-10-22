@@ -1,1 +1,1 @@
-I'm using Confluent.Kafka version 1.8.1. I'm also Serilog for all the logging and Newtonsoft.Json for serialization and deserialization.
+I'm using [https://docs.confluent.io/clients-confluent-kafka-dotnet/current/overview.html Confluent.Kafka] version 1.8.1. I'm also [https://serilog.net/ Serilog] for all the logging and [https://www.newtonsoft.com/json Newtonsoft.Json] for serialization and deserialization.
