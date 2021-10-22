@@ -1,4 +1,4 @@
-The Apollo Bus need to know needs to know which handler for each message.
+The ApolloBus need to know needs to know which handler for each message.
 
 
   public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
@@ -9,4 +9,4 @@ The Apollo Bus need to know needs to know which handler for each message.
      ...
   }
 
-[https://github.com/bteixeira691/EventBus/blob/master/Samples/RabbitMQ/MicroserviceB/Startup.cs Startup]
+[https://github.com/bteixeira691/EventBus/blob/master/Samples/Kafka/MicroserviceB/Startup.cs Startup]
